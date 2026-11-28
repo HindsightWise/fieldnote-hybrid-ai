@@ -204,5 +204,6 @@ test("open-source Apache-2.0 LICENSE and public release files pass hygiene check
   assert.equal(html.includes("innerHTML"), false, "web/index.html must never use innerHTML");
 
   const readme = fs.readFileSync(path.join(PROJECT_ROOT, "README.md"), "utf-8");
-  assert.equal(readme.includes("/Users/"), false, "README.md must not leak machine-local filesystem paths");
+  const localHomePrefix = ["", "Users", ""].join("/");
+  assert.equal(readme.includes(localHomePrefix), false, "README.md must not leak machine-local filesystem paths");
 });
