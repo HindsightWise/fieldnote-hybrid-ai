@@ -1,0 +1,14 @@
+{
+  "name": "fieldnote-hybrid-ai",
+  "version": "1.0.0",
+  "description": "Offline-first Field Inspection & Compliance Triage Workbench powered by Firebase AI Logic Hybrid Inference (Gemini Nano 4 + Cloud Gemini fallback).",
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test tests/hybrid_ai.test.mjs"
+  },
+  "dependencies": {
+    "firebase": "^13.4.0"
+  }
+}
